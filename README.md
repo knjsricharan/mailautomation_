@@ -1,12 +1,13 @@
 # Hackathon Email Automation (Google Sheets + Apps Script)
 
-This project automates confirmation emails for hackathon teams using **Google Sheets** and **Google Apps Script**.[web:67]
+This project automates confirmation emails for hackathon teams using **Google Sheets** and **Google Apps Script**.
 
 ## Features
 
 - Sends an email to the **Team Lead** when a row in the Sheet is created or updated.  
 - Injects the team’s **Team Code/ID** into a predefined email template.  
-- Uses a `MAIL_SENT` flag column so each team receives the email only once, even if the row is edited later.[web:64][web:67]
+- Uses a `MAIL_SENT` flag column so each team receives the email only once, even if the row is edited later.
+- if you wish to send again, you may clear the `MAIL_SENT` flag column.
 
 ## Prerequisites
 
@@ -18,7 +19,7 @@ This project automates confirmation emails for hackathon teams using **Google Sh
   - `TEAM_ID` – column AP (42)  
   - `LEADER_NAME` – column I (9)  
   - `LEADER_EMAIL` – column K (11)  
-  - `MAIL_SENT` – flag column, e.g. AQ (43)[web:67]
+  - `MAIL_SENT` – flag column, e.g. AQ (43)
 
 ## Setup
 
